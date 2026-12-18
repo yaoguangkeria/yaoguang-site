@@ -262,6 +262,14 @@ h2{
 .cr dd a{border-bottom:1px solid var(--line);transition:.18s;}
 .cr dd a:hover{border-bottom-color:var(--brand);color:var(--brand);}
 
+/* 微信二维码 */
+.qr-img{display:block;width:156px;height:156px;object-fit:contain;background:#fff;border:1px solid var(--line-soft);border-radius:10px;padding:6px;}
+.qr-row{display:flex;align-items:center;gap:22px;flex-wrap:wrap;}
+.contact-qr{display:flex;align-items:center;gap:20px;margin:8px 0 30px;padding:18px 20px;border:1px solid var(--line-soft);border-radius:12px;background:var(--paper-2,#faf8f4);}
+.contact-qr .qr-img{width:132px;height:132px;flex-shrink:0;}
+.contact-qr-text{font-size:14.5px;line-height:1.9;color:var(--ink-soft);}
+.contact-qr-text b{color:var(--ink);}
+
 /* ══════════ 页脚 ══════════ */
 footer{
   background:var(--brand-deep);color:#9FB2C4;padding:56px 0 44px;font-size:14px;line-height:1.9;
